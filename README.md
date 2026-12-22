@@ -19,7 +19,7 @@ An Android phone running Android 12 or newer. Signing in with Google is optional
 
 **Privacy**
 
-Read the Spindle privacy policy: https://sites.google.com/view/spindle-music-privacy-policy.
+Read the Spindle privacy policy: https://spindle-music.github.io/privacy-policy.
 
 **Contact**
 
